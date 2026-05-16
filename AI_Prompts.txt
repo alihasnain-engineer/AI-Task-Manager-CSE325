@@ -1,0 +1,9 @@
+1. Create React task manager app with CRUD operations.
+
+2. Improve React UI with modern CSS.
+
+3. Refactor this React function for readability.
+
+4. Generate Jest tests for task manager functions.
+
+5. Create GitHub Actions CI/CD pipeline.
