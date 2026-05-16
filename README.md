@@ -1,16 +1,49 @@
-# React + Vite
+# AI Task Manager – CSE325 Lab Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
+AI Task Manager is a modern React-based task management application developed for the Software Construction & Development (SC&D) course lab assignment. The project demonstrates AI-assisted software development, automated testing, CI/CD pipeline integration, and cloud deployment.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Add new tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed
+- Filter completed tasks
+- LocalStorage support
+- Responsive modern UI
+- Automated unit testing
+- Continuous Integration & Continuous Deployment (CI/CD)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
+- React.js
+- Vite
+- JavaScript (ES6)
+- CSS3
+- Vitest
+- ESLint
+- GitHub Actions
+- Vercel
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## AI-Assisted Development
+Artificial Intelligence tools were used to:
+- Generate React application code
+- Improve UI styling
+- Refactor functions for readability and maintainability
+- Generate unit tests and test cases
+- Create CI/CD pipeline configuration
+- Debug dependency and pipeline issues
+
+---
+
+## Installation
+
+Clone repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
